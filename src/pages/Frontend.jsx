@@ -45,6 +45,13 @@ const sidebarLinks = [
     description: 'Quick Reference Guide',
     color: 'from-gray-500 to-gray-500'
   },
+  { 
+    name: 'Roadmap', 
+    path: '/frontend/roadmap', 
+    icon: '🗺️', 
+    description: 'Learning Path',
+    color: 'from-purple-500 to-indigo-500'
+  },
 ];
 
 const Frontend = () => {

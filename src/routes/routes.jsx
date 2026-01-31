@@ -6,6 +6,7 @@ import { createBrowserRouter } from "react-router-dom";
 import App from "../App";
 import Home from "../pages/Home";
 import Frontend from "../pages/Frontend";
+import FrontendRoadmap from "../pages/FrontendRoadmap";
 import Backend from "../pages/Backend";
 import MachineLearning from "../pages/MachineLearning";
 import AndroidDevelopmentRoadmap from "../pages/AndroidDevelopmentRoadmap";
@@ -149,6 +150,7 @@ const routes = createBrowserRouter([
           { path: "reactjs", element: <ReactJs /> },
           { path: "tailwind", element: <TailwindCss /> },
           { path: "cheatsheet", element: <CheatSheet /> },
+          { path: "roadmap", element: <FrontendRoadmap /> },
         ],
       },
       { path: "/frontend/frontendprepsheet", element: <FrontendPrepSheet /> },
